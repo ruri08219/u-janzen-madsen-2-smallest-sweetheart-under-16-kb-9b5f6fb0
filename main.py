@@ -10,7 +10,7 @@ for p in glob.glob('/input/*.in'):
  d={w.lower()for w in W(m)if w[2:]}
  b=[l for l in u if{w.lower()for w in W(l)if w[2:]}&d]
  r=[x for l in b for x in N(l)]
- s=n+', '+M[c['mood'][:3]]+'! '+', '.join(r+["I'm here."])
+ s=n+', '+M[c['mood'][:3]]+'! '+', '.join(r+["I'm here for you."])
  if o and[w.lower()for w in W(s)]==[w.lower()for w in W(o[-1])]:s+=' again'
  q='/output/'+p[7:-3]+'.out'
  open(q,'w').write(json.dumps({'reply':s,'remember':N(m)})+'\n')
